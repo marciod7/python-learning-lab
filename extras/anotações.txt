@@ -1,0 +1,17 @@
+# Anotações - Márcio Oliveira
+# Livro: Pense em Python (Allen B. Downey)
+# Capítulos 1 e 2
+
+📘 Capítulo 1 - O Caminho do Programa
+- Aprendi que um programa é uma sequência de instruções que o computador segue passo a passo.
+- Compreendi a diferença entre comandos e expressões.
+- Testei operadores matemáticos (+, -, *, /, **, //, %) e percebi como o Python é intuitivo.
+
+📗 Capítulo 2 - Variáveis, Expressões e Instruções
+- Aprendi a criar variáveis e dar nomes significativos a elas.
+- Entendi a importância de usar comentários para explicar o código.
+- Percebi que o Python lê o código de cima para baixo, linha por linha.
+
+💡 Reflexão pessoal:
+Esses primeiros capítulos me mostraram que programar é como conversar com o computador.
+Cada linha é uma forma de ensinar a máquina a pensar como eu — e isso é fascinante.

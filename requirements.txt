@@ -1,0 +1,19 @@
+# Projeto: Pense em Python - Capítulos 1 e 2
+# Autor: Márcio Oliveira
+# Descrição: Exercícios e programas baseados no livro "Pense em Python" (Allen B. Downey)
+# Ambiente: Python 3.11 ou superior
+# 
+# Não há dependências externas neste projeto.
+# Todas as bibliotecas utilizadas fazem parte da biblioteca padrão do Python.
+# 
+# Bibliotecas padrão usadas:
+# - math (para cálculos de área e circunferência)
+#
+# Para criar o ambiente virtual (opcional):
+# python -m venv ambiente
+# ambiente\Scripts\activate  (Windows)
+# source ambiente/bin/activate  (Linux/Mac)
+#
+# Futuras dependências podem ser adicionadas aqui, por exemplo:
+# numpy==2.1.1
+# pandas==2.2.3

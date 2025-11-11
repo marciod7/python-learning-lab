@@ -1,0 +1,34 @@
+# ===========================================
+# Projeto: Pense em Python - Capítulos 1 e 2
+# Autor: Márcio Oliveira
+# Descrição: Configuração do Git para ignorar arquivos desnecessários
+# ===========================================
+
+# 🐍 Ambiente Virtual
+ambiente/
+venv/
+env/
+.venv/
+
+# 🧠 Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🧩 Arquivos temporários de IDEs
+.vscode/
+.idea/
+
+# 💾 Arquivos de sistema (Windows / Linux / macOS)
+.DS_Store
+Thumbs.db
+
+# 📦 Arquivos de pacotes ou logs
+*.log
+*.bak
+*.tmp
+
+# 📁 Arquivos de backup ou testes pessoais
+testes/
+backup/
