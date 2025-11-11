@@ -1,0 +1,7 @@
+Capítulo 5 — Condicionais e Recursão
+
+- Aprendi o uso de operadores lógicos e expressões booleanas.
+- Usei as instruções if, elif e else em diferentes cenários.
+- Criei funções recursivas e compreendi como a recursão funciona.
+- Entendi o risco de recursão infinita e a importância das condições de parada.
+- Experimentei entrada de teclado e depuração passo a passo.

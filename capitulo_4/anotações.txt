@@ -1,0 +1,7 @@
+Capítulo 4 — Funções e Interfaces
+
+- Aprendi a usar o módulo turtle para desenhar formas gráficas.
+- Criei funções reutilizáveis com parâmetros e docstrings.
+- Entendi como refatorar código para evitar repetição.
+- Analisei diagramas de pilha para compreender o fluxo das funções.
+- Apliquei depuração para rastrear erros e otimizar o código.
